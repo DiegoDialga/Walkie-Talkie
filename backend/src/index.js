@@ -20,7 +20,7 @@ app.use(express.json());
 app.use(cookieParser());
 app.use(
   cors({
-    origin: ["http://localhost:5173", "https://walkie-talkie-diego.netlify.app",
+    origin: ["http://localhost:5173", "https://walkie-talkie-diego.netlify.app"],
     credentials: true,
   })
 );
